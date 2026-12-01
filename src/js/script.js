@@ -9,6 +9,5 @@ document.body.addEventListener("click", (evt) => {
   if (!evt.target.matches("[data-full-img]")) return;
 
   lightBoxImage.src = evt.target.dataset.fullImg;
-  lightBoxImage.alt = evt.target.alt;
   lightBox.showModal();
 });
